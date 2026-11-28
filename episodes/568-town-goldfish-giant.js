@@ -82,7 +82,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT GOLDFISH',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'GOLDFISH ARE GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT GOLDFISH!'],
   title: 'In this town, goldfish are giant (Gary the ant and the cat)',
   description: 'Gary fed a giant goldfish one crumb. It wanted seconds. Then the cat came to go fishing. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'goldfish', 'giant', 'cat', 'funny', 'shorts'],
@@ -92,7 +92,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, goldfish are giant.',
+      say: 'In this town: giant goldfish!',
       show: ['floor', 'pond', 'rim', 'pads', 'trees', 'ripple', 'g'], ...env,
       cam: { pos: [0, 4.6, 10], look: [0, 3.2, 0], fov: 50, to: { pos: [0, 4.6, 9.5], look: [0, 3.2, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'drops', 'crumb', 'rod'); w.rod.userData.line.visible = false; w.cr.visible = false; fsh(w, .5, 1.1, -1.4, -Math.PI / 2 + .3, t, .9); pad(w, -.5, 1.8); gy(w, -.5, .1, 1.8, .4, t); },

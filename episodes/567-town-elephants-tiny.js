@@ -83,7 +83,7 @@ export default {
   pitch: 1.5,
   case: 'TINY ELEPHANTS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'ELEPHANTS ARE TINY'],
+  hook: ['IN THIS TOWN,', 'TINY ELEPHANTS!'],
   title: 'In this town, elephants are tiny (Gary the ant and the cat)',
   description: 'A tiny elephant watered Gary\'s flowers. Then it watered Gary. Then it watered the cat. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'elephant', 'tiny', 'cat', 'funny', 'shorts'],
@@ -93,7 +93,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, elephants are tiny.',
+      say: 'In this town: tiny elephants!',
       show: ['floor', 'path', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 2.5, 6.2], look: [0, .6, .6], fov: 44, to: { pos: [0, 2.5, 5.8], look: [0, .6, .6], fov: 42 } },
       update: (w, p, t) => { hide(w, 'flowers', 'drops'); w.cr.visible = false; gy(w, -.55, 0, .6, -.2, t); el(w, .75, .8, -Math.PI / 2 - .6, t); trunk(w.e, t, -.5); },

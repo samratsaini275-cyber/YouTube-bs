@@ -82,7 +82,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT CHICKENS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'CHICKENS ARE GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT CHICKENS!'],
   title: 'In this town, chickens are giant (Gary the ant and the cat)',
   description: 'A giant chicken laid an egg as big as a car. Gary guarded it. Then it hatched, and the chick was bigger than the cat. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'chicken', 'egg', 'giant', 'cat', 'funny', 'shorts'],
@@ -92,7 +92,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, chickens are giant.',
+      say: 'In this town: giant chickens!',
       show: ['floor', 'path', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 6.6, 11], look: [0, 5.2, 0], fov: 50, to: { pos: [0, 6.6, 10.5], look: [0, 5.2, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'car', 'egg', 'chick'); w.cr.visible = false; hen(w, .4, -1.2, -Math.PI / 2 + .4, 1.4, t); w.ck.head.rotation.z = -.3; gy(w, -1, 0, .4, .4, t); },

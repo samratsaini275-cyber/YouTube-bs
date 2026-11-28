@@ -81,7 +81,7 @@ export default {
   pitch: 1.5,
   case: 'TINY FLAMINGOS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'FLAMINGOS ARE TINY'],
+  hook: ['IN THIS TOWN,', 'TINY FLAMINGOS!'],
   title: 'In this town, flamingos are tiny (Gary the ant and the cat)',
   description: 'A tiny flamingo stood on one leg. Gary tried it too, with six legs. Then the cat tried it. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'flamingo', 'tiny', 'cat', 'funny', 'shorts'],
@@ -91,7 +91,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, flamingos are tiny.',
+      say: 'In this town: tiny flamingos!',
       show: ['floor', 'path', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 2.3, 5.4], look: [0, 1.32, .5], fov: 44, to: { pos: [0, 2.3, 5], look: [0, 1.32, .5], fov: 42 } },
       update: (w, p, t) => { w.cr.visible = false; fla(w, .7, .8, -.9, t); gy(w, -.7, 0, .5, -.2, t); },

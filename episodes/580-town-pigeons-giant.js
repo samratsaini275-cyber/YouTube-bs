@@ -88,7 +88,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT PIGEONS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'PIGEONS ARE GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT PIGEONS!'],
   title: 'In this town, pigeons are giant (Gary the ant and the cat)',
   description: 'Gary dropped a crumb. A giant pigeon took the crumb and Gary, gave him a tour of town, and dropped him on the cat. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'pigeon', 'giant', 'cat', 'funny', 'shorts'],
@@ -98,7 +98,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, pigeons are giant.',
+      say: 'In this town: giant pigeons!',
       show: ['floor', 'path', 'trees', 'g'], ...env,
       cam: { pos: [0, 5.4, 10.5], look: [0, 4.5, 0], fov: 50, to: { pos: [0, 5.4, 10], look: [0, 4.5, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'town', 'crumb'); w.cr.visible = false; pgn(w, .4, 0, -1.2, .4, t); bob(w.pg, t, .5); gy(w, -.8, 0, 1, .4, t); },

@@ -94,7 +94,7 @@ export default {
   pitch: 1.5,
   case: 'TINY DINOSAURS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'DINOSAURS ARE TINY'],
+  hook: ['IN THIS TOWN,', 'TINY DINOSAURS!'],
   title: 'In this town, dinosaurs are tiny (Gary the ant and the cat)',
   description: 'A tiny T. rex tried to roar at Gary. Out came a peep. Then the cat showed up. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'dinosaur', 'trex', 'tiny', 'cat', 'funny', 'shorts'],
@@ -104,7 +104,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, dinosaurs are tiny.',
+      say: 'In this town: tiny dinosaurs!',
       show: ['floor', 'path', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 3.6, 5.8], look: [0, 1.2, .5], fov: 44, to: { pos: [0, 3.6, 5.4], look: [0, 1.2, .5], fov: 42 } },
       update: (w, p, t) => { hide(w, 'peep'); w.cr.visible = false; dn(w, .75, .7, Math.PI + .5, t); w.r.jaw.rotation.z = -.6 - .1 * Math.sin(t * 8); gy(w, -.6, 0, .5, -.2, t); },

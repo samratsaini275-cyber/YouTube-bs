@@ -81,7 +81,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT TURTLES',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'TURTLES ARE GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT TURTLES!'],
   title: 'In this town, turtles are giant (Gary the ant and the cat)',
   description: 'Gary took the turtle bus. It was very, very slow. The cat walked faster. Gary got there next Tuesday. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'turtle', 'giant', 'cat', 'funny', 'shorts'],
@@ -91,7 +91,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, turtles are giant.',
+      say: 'In this town: giant turtles!',
       show: ['floor', 'road', 'lines', 'trees', 'g'], ...env,
       cam: { pos: [1, 3.4, 10], look: [0, 1.3, 0], fov: 50, to: { pos: [1, 3.4, 9.5], look: [0, 1.3, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'stop', 'cal'); w.cr.visible = false; tp(w, -.7, -.8, -Math.PI / 2 + .25, t, false, 1.2); gy(w, 1.5, 0, 1, 2.8, t); },

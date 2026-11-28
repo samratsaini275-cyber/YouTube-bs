@@ -83,7 +83,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT SPIDERS',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'SPIDERS ARE GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT SPIDERS!'],
   title: 'In this town, spiders are giant (Gary the ant and the cat)',
   description: 'A giant friendly spider built Gary a web hammock. Gary napped in it. Then the cat jumped in. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'spider', 'giant', 'cat', 'funny', 'shorts'],
@@ -93,7 +93,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, spiders are giant.',
+      say: 'In this town: giant spiders!',
       show: ['floor', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 5.8, 9.4], look: [0, 4.2, 0], fov: 50, to: { pos: [0, 5.8, 8.9], look: [0, 4.2, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'web', 'posts'); w.cr.visible = false; spx(w, .4, -1.2, -.3, 1.3, t); gy(w, -.8, 0, .8, .4, t); },
