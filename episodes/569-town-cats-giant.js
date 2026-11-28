@@ -98,14 +98,14 @@ export default {
       update: (w, p, t) => { w.hall.position.set(0, 0, -.6); ctAt(w, .9, 2.1, -.6, 0, 1); const sn = p > .35; w.c.eyes.forEach((e, i) => e.scale.y = sn ? (i % 2 ? .2 : .15) : (i % 2 ? .8 : .6)); w.c.head.rotation.z = sn ? -.3 : .35; const f = Math.max(0, (p - .35) * 1.6); gy(w, .8 + f * 2, 5.3 + f * 1.8, .2, 0, t); w.g.rotation.z = f * 8; w.dust.visible = sn; w.dust.position.set(2.4, 4.1, -.6); w.dust.children.forEach(d => { const q = Math.min(1, f * 1.5); d.position.set(Math.abs(Math.cos(d.userData.a)) * q * 1.6, Math.sin(d.userData.a) * q * .8, Math.sin(d.userData.a * 2) * q * .6); }); },
     },
     {
-      say: 'Gary flew all the way home.',
+      say: 'And Gary flew all the way home.',
       show: ['floor', 'path', 'trees', 'fence', 'g'], sky: '#AED6F1', lightAt: [3, 10, 8], lightDist: 30,
       cam: { pos: [0, 2.2, 6], look: [0, 1.2, 0], fov: 50, to: { pos: [0, 2.2, 5.6], look: [0, 1, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'hall', 'dust'); w.cr.visible = false; const f = Math.min(1, p * 1.5); gy(w, -2 + f * 2, 4 - f * 4, .6, 0, t); w.g.rotation.z = (1 - f) * 10; },
     },
     {
-      say: 'Best giant cat bed: a barn, a swimming pool, or a whole field? Comment below.',
-      quiz: { q: 'Best bed for a giant cat?', options: ['A barn', 'A swimming pool', 'A whole field'], answer: 'Fun fact: cats walk on their toes, with their heels off the ground.' },
+      say: 'Best giant cat bed: a treehouse, a swimming pool, or a whole field? Comment below.',
+      quiz: { q: 'Best bed for a giant cat?', options: ['A treehouse', 'A swimming pool', 'A whole field'], answer: 'Fun fact: cats walk on their toes, with their heels off the ground.' },
       show: ['floor', 'path', 'trees', 'fence', 'g'], sky: '#5DADE2', lightAt: [3, 10, 8], lightDist: 30,
       cam: { pos: [2, 5.6, 11], look: [0, 4.4, 0], fov: 52, to: { pos: [-2, 5.6, 11], look: [0, 4.4, 0] } },
       update: (w, p, t) => { hide(w, 'hall', 'dust'); ctAt(w, .6, 0, -1.6, -Math.PI / 2 + .3, 1.4); w.c.head.rotation.z = -.35; gy(w, -.4, 0, 1.2, .4, t); },
