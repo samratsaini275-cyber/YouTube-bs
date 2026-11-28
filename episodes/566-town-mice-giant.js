@@ -80,7 +80,7 @@ export default {
   pitch: 1.5,
   case: 'GIANT MICE',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'EVERY MOUSE IS GIANT'],
+  hook: ['IN THIS TOWN,', 'GIANT MICE!'],
   title: 'In this town, mice are giant (Gary the ant and the cat)',
   description: 'The cat hid behind Gary. Gary offered the giant mouse some cheese. Then the mouse got a good look at Gary. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'mouse', 'giant', 'cat', 'funny', 'shorts'],
@@ -90,7 +90,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, every mouse is giant.',
+      say: 'In this town: giant mice!',
       show: ['floor', 'path', 'trees', 'fence', 'g'], ...env,
       cam: { pos: [0, 3.6, 10], look: [.1, 2.6, 0], fov: 50, to: { pos: [0, 3.6, 9.6], look: [.1, 2.6, 0], fov: 48 } },
       update: (w, p, t) => { hide(w, 'cheese'); ms(w, 1, -1.2, -Math.PI / 2 - .6, 1.5, t); w.m.head.rotation.z = -.2; ctAt(w, -.9, 0, 1.2, .5, .26); shiver(w, t); gy(w, .5, 0, 1.9, .5, t); },
