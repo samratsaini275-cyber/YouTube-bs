@@ -134,8 +134,8 @@ export default {
       update: (w, p, t) => { hide(w, 'peep'); const f = Math.max(0, (p - .15) * 1.3); ctAt(w, 1.9 + f * 3.2, Math.abs(Math.sin(t * 9)) * .2 * (f > 0 ? 1 : 0), -.6, f > 0 ? 0 : Math.PI, .42); w.c.eyes.forEach((e, i) => e.scale.y = i % 2 ? 2.4 : 1.6); dn(w, -.1 + f * 2.4, .6, 0, t, f > 0, 14); w.r.jaw.rotation.z = -.7; gy(w, -1, 0, .6, 0, t); w.g.rotation.z = f > 0 ? .25 * Math.sin(t * 8) : 0; },
     },
     {
-      say: 'Best name for a tiny T. rex: Chomp, Pebble, or Rexy? Comment below.',
-      quiz: { q: 'Best name for a tiny T. rex?', options: ['Chomp', 'Pebble', 'Rexy'], answer: 'Fun fact: "dinosaur" comes from Greek words meaning "fearfully great lizard."' },
+      say: 'Best name for a tiny dinosaur: Pebble, Nugget, or Rexy? Comment below.',
+      quiz: { q: 'Best name for a tiny dinosaur?', options: ['Pebble', 'Nugget', 'Rexy'], answer: 'Fun fact: "dinosaur" comes from Greek words meaning "fearfully great lizard."' },
       show: ['floor', 'path', 'trees', 'fence', 'g'], sky: '#5DADE2', lightAt: [3, 10, 8], lightDist: 30,
       cam: { pos: [1.2, 3.6, 5.8], look: [0, 1.2, .5], fov: 44, to: { pos: [-1.2, 3.6, 5.8], look: [0, 1.2, .5] } },
       update: (w, p, t) => { hide(w, 'peep'); w.cr.visible = false; dn(w, .75, .7, Math.PI + .5, t); gy(w, -.6, 0, .5, -.2, t); },
