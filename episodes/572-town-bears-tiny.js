@@ -83,7 +83,7 @@ export default {
   year: 'IN THIS TOWN…',
   hook: ['IN THIS TOWN,', 'BEARS ARE TINY'],
   title: 'In this town, bears are tiny (Gary the ant and the cat)',
-  description: 'A tiny bear hid with the teddy bears. Nobody could tell which was which. Then the cat came by. (A made-up comedy sketch.)',
+  description: 'A tiny bear blended in with the teddy bears. Nobody could tell which was which. Then the cat came by. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'bear', 'tiny', 'cat', 'funny', 'shorts'],
   sources: [
     'Comedy sketch: teddy-bear-sized bears are made up. Quiz fact: grizzly bears can run as fast as 56 km (35 miles) per hour over short distances (Encyclopaedia Britannica, "How Fast Can Bears Run?").',
@@ -97,7 +97,7 @@ export default {
       update: (w, p, t) => { hide(w, 'shelf'); noTeds(w); w.cr.visible = false; bp(w.b, .6, 0, .7, -.3, .16); w.b.arms[1].rotation.set(0, 0, 2.4 + .3 * Math.sin(t * 8)); w.b.mouth.scale.set(1.5, 1.4, .5); gy(w, -.5, 0, 0, -.3, t); },
     },
     {
-      say: 'One hid with the teddy bears.',
+      say: 'One blended in with the teddy bears.',
       show: ['floor', 'wall', 'shelf'], ...env,
       cam: { pos: [0, 2.4, 4.6], look: [0, 2, -1.5], fov: 44, to: { pos: [0, 2.4, 4.2], look: [0, 2, -1.5], fov: 42 } },
       update: (w, p, t) => { w.g.visible = false; w.cr.visible = false; shelfRow(w, 0); },
