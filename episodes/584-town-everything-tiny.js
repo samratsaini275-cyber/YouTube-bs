@@ -120,7 +120,7 @@ export default {
   pitch: 1.5,
   case: 'EVERYTHING IS TINY',
   year: 'IN THIS TOWN…',
-  hook: ['IN THIS TOWN,', 'EVERYTHING IS TINY'],
+  hook: ['IN THIS TOWN,', 'TINY EVERYTHING!'],
   title: 'In this town, everything is tiny (season finale: Gary the ant and the cat)',
   description: 'Season finale: a tiny dog, a tiny elephant and a tiny panda march past Gary in a parade. Then the cat walks in, regular size. (A made-up comedy sketch.)',
   tags: ['inthistown', 'garytheant', 'tiny', 'animals', 'cat', 'funny', 'shorts'],
@@ -130,7 +130,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'In this town, everything is tiny.',
+      say: 'In this town: tiny everything!',
       show: ['floor', 'path', 'trees', 'fence', 'flags', 'g'], ...env,
       cam: { pos: [0, 2.3, 6.2], look: [.1, 1.42, .5], fov: 46, to: { pos: [0, 2.3, 5.8], look: [.1, 1.42, .5], fov: 44 } },
       update: (w, p, t) => { w.cr.visible = false; parade(w, .75 + p * .3, t); gy(w, -1.4, 0, .1, .3, t); },
@@ -142,7 +142,7 @@ export default {
       update: (w, p, t) => { w.g.visible = false; w.cr.visible = false; parade(w, -.2 + p * 1.8, t); },
     },
     {
-      say: 'They marched past Gary in a parade.',
+      say: 'They all marched in a parade.',
       show: ['floor', 'path', 'trees', 'fence', 'flags', 'g'], ...env,
       cam: { pos: [-.4, 2.4, 5.4], look: [0, 1, .4], fov: 46, to: { pos: [-.4, 2.4, 5], look: [0, 1, .4], fov: 44 } },
       update: (w, p, t) => { w.cr.visible = false; parade(w, -.4 + p * 2.6, t); gy(w, -.3, 0, -.2, 0, t); w.g.rotation.y = -.3 + .3 * Math.sin(t * 3); },
