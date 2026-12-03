@@ -89,7 +89,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'Look! Gary got a pet pill bug.',
+      say: 'Look at Gary\'s new pet pill bug.',
       show: ['floor', 'path', 'grass', 'g'], ...env,
       cam: { pos: [0, 2.3, 5.4], look: [0, 1.3, .5], fov: 44, to: { pos: [0, 2.3, 5], look: [0, 1.3, .5], fov: 42 } },
       update: (w, p, t) => { hide(w, 'lane', 'pins', 'home'); w.cr.visible = false; gy(w, -.9, 0, .4, -.2, t); bug(w, .7, .6, Math.PI + .6, t); },
