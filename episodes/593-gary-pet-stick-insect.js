@@ -85,7 +85,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'Look at Gary\'s new pet stick insect.',
+      say: 'Meet Gary\'s pet stick insect.',
       show: ['floor', 'path', 'grass', 'g'], ...env,
       cam: { pos: [0, 2.3, 5.4], look: [0, 1.3, .5], fov: 44, to: { pos: [0, 2.3, 5], look: [0, 1.3, .5], fov: 42 } },
       update: (w, p, t) => { hide(w, 'twigs'); w.cr.visible = false; gy(w, -.9, 0, .4, -.2, t); stk(w, .9, 0, .7, Math.PI + .7, t); },
