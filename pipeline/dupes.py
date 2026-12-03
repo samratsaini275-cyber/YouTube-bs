@@ -8,6 +8,8 @@ for f in sorted(glob.glob('episodes/*.js')):
         continue
     t = re.sub(r"[?.!]|\(.*?\)", "", m.group(1).lower()).replace("what would happen if ", "").strip()
     t = re.sub(r"\b(huge|enormous|massive|big)\b", "giant", t)
+    t = re.sub(r"^(we|you|people|humans) (had|could|were)\b", r"humans \2", t)
+    t = re.sub(r"s\b", "", t)  # treat "tail"/"tails" alike
     d[t].append(f.split('/')[1].split('-')[0])
 bad = {t: v for t, v in d.items() if len(v) > 1}
 for t, v in bad.items():
