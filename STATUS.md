@@ -1,10 +1,10 @@
 # Production status
 
-**Now:** episode 560 — 🎙️ narrating 0/?
+**Now:** episode 584 — 🎙️ narrating 0/?
 
-**Finished videos:** 569 of 574 written &nbsp; `████████████████████`
+**Finished videos:** 593 of 594 written &nbsp; `████████████████████`
 
-**Narrative 31: In This Town… (season 6: tiny and giant animals)** — 0 of 20 finished &nbsp; `░░░░░░░░░░░░░░░░░░░░`
+**Narrative 32: Gary's Big World (season 5: Gary's pets)** — 0 of 20 finished &nbsp; `░░░░░░░░░░░░░░░░░░░░`
 
 | # | Episode | Style | Status |
 |---|---|---|---|
@@ -567,11 +567,31 @@
 | 557 | The Tiny Wolves | 3D | ✅ done |
 | 558 | Sleeping Standing Up | 3D | ✅ done |
 | 559 | The Tiny Owls | 3D | ✅ done |
-| 560 | The Skunk Tails | 3D | 🎙️ narrating 0/? |
-| 561 | The Tiny Pigs | 3D | 📝 scripted, in queue |
-| 562 | The Duck Feet | 3D | 📝 scripted, in queue |
-| 563 | The Tiny Hippos | 3D | 📝 scripted, in queue |
-| 564 | The Elephant-Ear Dog | 3D | 📝 scripted, in queue |
+| 560 | The Lion Manes | 3D | ✅ done |
+| 561 | The Tiny Pigs | 3D | ✅ done |
+| 562 | The Pelican Pouches | 3D | ✅ done |
+| 563 | The Tiny Hippos | 3D | ✅ done |
+| 564 | The Elephant-Ear Dog | 3D | ✅ done |
+| 565 | Tiny Dogs | 3D | ✅ done |
+| 566 | Giant Mice | 3D | ✅ done |
+| 567 | Tiny Elephants | 3D | ✅ done |
+| 568 | Giant Goldfish | 3D | ✅ done |
+| 569 | Giant Cats | 3D | ✅ done |
+| 570 | Giant Worms | 3D | ✅ done |
+| 571 | Giant Turtles | 3D | ✅ done |
+| 572 | Tiny Bears | 3D | ✅ done |
+| 573 | Tiny Sloths | 3D | ✅ done |
+| 574 | Tiny Dinosaurs | 3D | ✅ done |
+| 575 | Giant Chickens | 3D | ✅ done |
+| 576 | Giant Spiders | 3D | ✅ done |
+| 577 | Tiny Sharks | 3D | ✅ done |
+| 578 | Tiny Bunnies | 3D | ✅ done |
+| 579 | Tiny Pandas | 3D | ✅ done |
+| 580 | Giant Pigeons | 3D | ✅ done |
+| 581 | Tiny Lions | 3D | ✅ done |
+| 582 | Tiny Otters | 3D | ✅ done |
+| 583 | Tiny Flamingos | 3D | ✅ done |
+| 584 | Everything Is Tiny | 3D | 🎙️ narrating 0/? |
 | 900 | Lies Float | 3D | ✅ done |
 | 901 | Sorry Shrinks | 3D | ✅ done |
 | 902 | Yawns Knock You Out | 3D | ✅ done |
@@ -583,4 +603,4 @@
 | 908 | Footprints Glow | 3D | ✅ done |
 | 909 | Singing Grows Plants | 3D | ✅ done |
 
-_Updated 2026-11-28 20:04 UTC by `pipeline/status.py`. This file is rewritten automatically while a build is running._
+_Updated 2026-12-03 04:50 UTC by `pipeline/status.py`. This file is rewritten automatically while a build is running._
