@@ -92,7 +92,7 @@ export default {
   setup,
   scenes: [
     {
-      say: 'Gary the ant got a pet ladybug.',
+      say: 'Look! Gary got a pet ladybug.',
       show: ['floor', 'path', 'grass', 'g'], ...env,
       cam: { pos: [0, 2.3, 5.4], look: [0, 1.3, .5], fov: 44, to: { pos: [0, 2.3, 5], look: [0, 1.3, .5], fov: 42 } },
       update: (w, p, t) => { hide(w, 'leash', 'drop'); w.cr.visible = false; gy(w, -.7, 0, .5, -.2, t); lady(w, .8, 0, .7, Math.PI - .6, t); },
